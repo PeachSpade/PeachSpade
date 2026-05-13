@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm PeachSpade (Hamdan Tayyab)</h1>
 <h3 align="center">A passionate developer currently based in the US</h3>
 
-- 🌱 I’m currently learning **Swift & Rust**
+- 🌱 I’m currently learning **Rust**
 
 - 💬 Ask me about **Game Dev & Object Oriented Programming**
 
-- 📫 How to reach me **technoblade2077@proton.me**
+- 📫 How to reach me **hamdantayyab2005@outlook.com**
 
 - ⚡ Fun fact **I like speed running video games and breaking my fingers on the piano :)**
 
